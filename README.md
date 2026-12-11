@@ -5,7 +5,6 @@
 [![ALX](https://img.shields.io/badge/ALX-Software_Engineering-00d4ff?style=flat-square)](https://www.alxafrica.com/)
 [![Django](https://img.shields.io/badge/Django-Latest-092e20?style=flat-square&logo=django)](https://www.djangoproject.com/)
 [![Python](https://img.shields.io/badge/Python-3.x-3776ab?style=flat-square&logo=python)](https://www.python.org/)
-[![License](https://img.shields.io/badge/License-MIT-green?style=flat-square)](LICENSE)
 
 ---
 
@@ -35,7 +34,7 @@ Through this lab, you will:
 
 ```
 Alx_DjangoLearnLab/
-├── 📁 0x1.Introduction_to_Django/
+├── 📁 0x1.Introduction_ to_ Django/
 │   └── LibraryProject/          # First Django project
 │
 ├── 📁 django-models/
@@ -50,7 +49,7 @@ Alx_DjangoLearnLab/
 │
 ├── 📁 api_project/              # API development basics
 │
-├── 📁 advanced_api_project/     # Advanced API concepts
+├── 📁 advanced-api-project/     # Advanced API concepts
 │
 └── 📄 README.md                 # You are here
 ```
@@ -89,9 +88,9 @@ pip install -r requirements.txt
 pip install django djangorestframework
 
 # Navigate to a project
-cd 0x1.Introduction_to_Django/LibraryProject
+cd "0x1.Introduction_ to_ Django/LibraryProject"
 
-# Run migrations
+# Create the local database
 python manage.py migrate
 
 # Create superuser (optional but recommended)
@@ -105,10 +104,12 @@ python manage.py runserver
 
 ---
 
+Each exercise creates its own local database when you run migrations. Use synthetic accounts and data for coursework. Local databases, Python caches, virtual environments, and environment configuration are ignored by Git.
+
 ## 📚 Projects Overview
 
 ### 1. 📖 LibraryProject
-**Location**: `0x1.Introduction_to_Django/LibraryProject/`
+**Location**: `0x1.Introduction_ to_ Django/LibraryProject/`
 
 Your first Django project! Learn the fundamentals:
 - Django project structure
@@ -118,7 +119,7 @@ Your first Django project! Learn the fundamentals:
 
 **Run it:**
 ```bash
-cd 0x1.Introduction_to_Django/LibraryProject
+cd "0x1.Introduction_ to_ Django/LibraryProject"
 python manage.py runserver
 ```
 
@@ -229,7 +230,7 @@ Introduction to Django REST Framework:
 ---
 
 ### 7. 🚀 Advanced API Project
-**Location**: `advanced_api_project/`
+**Location**: `advanced-api-project/`
 
 Advanced API development techniques:
 - Custom permissions
@@ -512,9 +513,9 @@ Contributions, issues, and feature requests are welcome!
 
 ---
 
-## 📜 License
+## Program context
 
-This project is part of the ALX Software Engineering program. Feel free to use it for learning purposes.
+This repository contains ALX Software Engineering learning exercises.
 
 ---
 
