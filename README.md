@@ -104,7 +104,13 @@ python manage.py runserver
 
 ---
 
-Each exercise creates its own local database when you run migrations. Use synthetic accounts and data for coursework. Local databases, Python caches, virtual environments, and environment configuration are ignored by Git.
+The SQLite exercises create local databases when you run migrations. Use synthetic accounts and data for coursework. Local databases, Python caches, virtual environments, and environment configuration are ignored by Git.
+
+### Local credentials
+
+Each exercise generates a fresh development signing key when it starts. To retain sessions across restarts, generate a unique local `DJANGO_SECRET_KEY` and export it from a private shell or local environment file before running Django. Keep this value outside Git.
+
+The blog exercise uses MySQL. Set `DJANGO_DB_USER` and `DJANGO_DB_PASSWORD` for your local account and optionally set `DJANGO_DB_NAME` and `DJANGO_DB_HOST`. For an existing local database, use its current settings before running migrations.
 
 ## 📚 Projects Overview
 
@@ -415,7 +421,7 @@ class PostModelTest(TestCase):
 import os
 from decouple import config
 
-SECRET_KEY = config('SECRET_KEY')
+SECRET_KEY = config("DJANGO_SECRET_KEY")
 DEBUG = config('DEBUG', default=False, cast=bool)
 ALLOWED_HOSTS = config('ALLOWED_HOSTS').split(',')
 
